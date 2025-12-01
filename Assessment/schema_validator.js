@@ -93,7 +93,7 @@ const data = {
 //   age: 20,
 //   active: true,
 //   address: {
-//     city: "",
+//     city: "rajkot",
 //     pin: "12345",
 //   },
 // };
